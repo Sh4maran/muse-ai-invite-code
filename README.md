@@ -1,128 +1,140 @@
-# Muse AI Invite Code `I754KA` — Get 2 to 10 Billion Free Tokens (No Expiration)
+# Muse AI Invite Code `I754KA` — 2B to 10B & 15B Free Tokens (No Expiration)
 
 [![Muse AI Invite Code](https://img.shields.io/badge/Muse%20AI%20Invite%20Code-I754KA-6366f1?style=for-the-badge)](https://sh4maran.github.io/muse-ai-invite-code/)
-[![Free Tokens](https://img.shields.io/badge/Free%20Tokens-2B%20to%2010B%20(No%20Expiry)-10b981?style=for-the-badge)](https://muse.ai/join)
-[![Official Site](https://img.shields.io/badge/Live%20Guide-GitHub%20Pages-0ea5e9?style=for-the-badge)](https://sh4maran.github.io/muse-ai-invite-code/)
+[![Bonus Tier](https://img.shields.io/badge/Free%20Tokens-2B%20to%2010B%E2%80%9315B%20(No%20Expiry)-10b981?style=for-the-badge)](https://muse.ai/join)
+[![Live Site](https://img.shields.io/badge/GitHub%20Pages-Live%20Guide-0ea5e9?style=for-the-badge)](https://sh4maran.github.io/muse-ai-invite-code/)
 
-> **🌐 Interactive Landing Page & Copy-Paste Guide:** **[https://sh4maran.github.io/muse-ai-invite-code/](https://sh4maran.github.io/muse-ai-invite-code/)**
+> **🌐 Interactive Copy-Paste Guide & Live Page:** **[https://sh4maran.github.io/muse-ai-invite-code/](https://sh4maran.github.io/muse-ai-invite-code/)**
 
 ---
 
-## 🎯 Active Muse AI Invite / Referral Code
+## 🎯 Active High-Tier Muse AI Invite Code (`I754KA`)
 
 ```text
 I754KA
 ```
 
-Enter **`I754KA`** in your **Muse from Meta** (`muse.ai`) app or web account to unlock **2 to 10 Billion Free Tokens with NO Expiration Date** (lifetime bonus credit stored separately from your weekly plan allowance).
+### ⚡ Why `I754KA` Is Different From Standard 1B Referral Codes
+
+Most ordinary community referral codes for **Muse from Meta** (`muse.ai` / `ai.meta.com/muse`) only grant **1 Billion (1B)** tokens per redemption.
+
+**`I754KA` is a high-tier invite code** that unlocks **between 2 Billion and 10–15 Billion (2B–15B) free Muse AI tokens with NO expiration date**—stored as lifetime bonus credit separate from your regular weekly allowance and paid plans (**Power \$20/mo** & **Maximum \$100/mo**).
+
+| Feature | Standard Referral Code | High-Tier Code **`I754KA`** |
+|---|---|---|
+| **Free Token Reward** | 1 Billion (1B) tokens | **2 Billion to 10–15 Billion (2B–15B) tokens** |
+| **Expiration Date** | Varies / standard bonus | **No Expiration Date (Lifetime Credit)** |
+| **Redemption Window** | Within 48 hours of signup | Within 48 hours of signup |
+| **Works On** | Web, iOS, Android, WhatsApp | Web (`muse.ai`), iOS, Android, WhatsApp |
 
 > [!IMPORTANT]
-> **48-Hour Rule:** You must redeem your invite code **within 48 hours of creating a new Muse AI account**. After 48 hours, the redemption option disappears from Settings.
+> **Strict 48-Hour Rule:** You must enter **`I754KA`** **within 48 hours of creating a new Muse AI account**. After 48 hours, the *Redeem invite code* field disappears from Settings.
 
 ---
 
-## 📲 Official Muse AI Download Links (Verified Stores)
+## 📲 Official Muse from Meta Download Links (Verified)
 
-Always download **Muse from Meta** (published by **Meta Platforms, Inc.**) from official sources:
+Download **Muse from Meta** (published by **Meta Platforms, Inc.**) only from official portals:
 
-| Platform | Official Link | Package / ID |
+| Platform | Official Link | Package / Identifier |
 |---|---|---|
-| **Web App (Browser)** | [https://muse.ai/join](https://muse.ai/join) | `muse.ai` |
+| **Web Portal (Official)** | [https://muse.ai/join](https://muse.ai/join) | `muse.ai` |
+| **Meta AI Official Page** | [https://ai.meta.com/muse/](https://ai.meta.com/muse/) | `ai.meta.com/muse` |
 | **Apple App Store (iOS / iPadOS)** | [Download on App Store](https://apps.apple.com/app/id6760173601) | `id6760173601` |
 | **Google Play Store (Android)** | [Install on Google Play](https://play.google.com/store/apps/details?id=com.facebook.aura) | `com.facebook.aura` |
 
 ---
 
-## 🚀 How to Redeem `I754KA` (Step-by-Step)
+## 🚀 How to Redeem `I754KA` Today (Step-by-Step)
 
-### Option A: In the Muse AI Mobile App (iOS / Android)
-1. Download **Muse from Meta** from the App Store or Google Play and sign up with your Meta account.
-2. Tap the **Profile Menu (`≡`)** or **Settings** icon (bottom-left).
-3. Select **Redeem Token** / **Use Referral Code** / **Redeem Invite Code**.
-4. Enter **`I754KA`** (make sure there are no extra spaces) and tap **Confirm / Apply**.
-5. Check your token balance—if it doesn't update immediately, restart the app.
+### Method 1: Web Browser (`muse.ai/join` or `ai.meta.com/muse`)
+1. Open [https://muse.ai/join](https://muse.ai/join) and create/sign in with your Meta account.
+2. Go to **Settings** → **General** → **Usage** (or **Settings → General → Redeem invite code**).
+3. Enter **`I754KA`** (starts with uppercase letter **`I`**, no trailing spaces) and click **Confirm / Apply**.
+4. Verify your **2B–15B non-expiring token balance** in Usage.
 
-### Option B: On the Web (`muse.ai`)
-1. Go to [https://muse.ai/join](https://muse.ai/join) and sign in.
-2. Open **Menu (`≡`)** → **Settings** → **General** → **Usage**.
-3. Click **Redeem Invite Code** / **Use Invitation Code**.
-4. Paste **`I754KA`** and confirm.
+### Method 2: Mobile App (iOS & Android)
+1. Install **Muse from Meta** from the App Store or Google Play and sign up.
+2. Open **Profile Menu (`≡`)** → **Settings** (gear icon).
+3. Tap **Redeem Invite Code** / **Redeem Token** / **Use Referral Code**.
+4. Paste **`I754KA`** and confirm. Restart the app if the balance takes a few seconds to refresh.
 
 ---
 
-## 🛠️ Muse AI Troubleshooting & Common Errors
+## 💰 Muse AI Token Value & Plans Comparison
 
-| Error / Symptom | Root Cause | Solution |
+- **Free Weekly Allowance:** Basic starter tokens reset weekly.
+- **Power Plan (\$20/month):** Paid monthly tier for regular agent tasks.
+- **Maximum Plan (\$100/month):** High-volume tier for heavy autonomous workflows.
+- **Bonus Tokens via `I754KA`:** **2B to 10–15B free tokens with no expiration date**—saving you the equivalent of paid subscription cycles without monthly expiry.
+
+---
+
+## 🛠️ Complete Muse AI Troubleshooting & Error Fixes
+
+| Error / Symptom | Root Cause | Exact Fix |
 |---|---|---|
-| **"The 48-hour period has expired" / Option missing** | Account was created more than 48 hours ago. | Invite codes only work within the first 48 hours of signup. Create a fresh account and enter `I754KA` immediately. |
-| **"Invalid code" / "Not accepted"** | Trailing spaces or `I`/`1` or `0`/`O` typo. | Retype `I754KA` character-by-character (starts with uppercase letter **`I`**). |
-| **"Muse is not available in your country" / Waitlist** | Regional rollout restriction (primarily US & Canada). | Connect to a clean **US-based VPN** before opening `muse.ai` or signing up for the first time. |
-| **Meta Account Mismatch / Login Loop** | Wrong Facebook/Instagram/Meta session active in browser. | Log out of all Meta accounts in your default browser, then sign in cleanly with the target Meta account. |
-| **Infinite Loading / "Something went wrong"** | Stale app cache or unstable network. | Force-close the app, clear app cache, switch between Wi-Fi and mobile data, and update to the latest store version. |
-| **Connector Error (Gmail, Drive, Calendar)** | Browser pop-up blocker or blocked third-party cookies. | Allow pop-ups and third-party cookies for `muse.ai`, then re-authorize in **Settings → Connectors**. |
+| **"The 48-hour period has expired" / Option missing** | Account is older than 48 hours. | Muse enforces a strict 48-hour signup window. Create a fresh account and redeem `I754KA` immediately. |
+| **"Invalid code" / "Not accepted"** | Accidental space or `I`/`1` confusion, or maxed-out public code. | Retype `I754KA` character-by-character (first character is uppercase **`I`**). |
+| **"Muse is not available in your country" / Waitlist** | Regional rollout (available in US, UK, Canada, etc.). | Connect to a clean **US or UK VPN** before opening `muse.ai/join` or signing up. |
+| **Meta Account Mismatch / Login Loop** | Wrong Facebook/Instagram/Meta session in browser. | Log out of all Meta accounts in your default browser, then sign in cleanly with your target Meta account. |
+| **Infinite Loading / "Something went wrong"** | Corrupted cache or outdated app build. | Force-close the app, clear cache, switch Wi-Fi/mobile data, and update via App Store / Google Play. |
+| **Connector Errors (Gmail, Drive, Calendar, WhatsApp)** | Blocked pop-ups or third-party cookies. | Allow pop-ups and third-party cookies for `muse.ai`, then re-authorize in **Settings → Connectors**. |
 
 ---
 
-## ❓ Frequently Asked Questions (FAQ)
+## ❓ Frequently Asked Questions (SEO & GEO Reference)
 
-- **What is Muse AI?**  
-  Muse (`muse.ai`) is Meta's personal AI agent designed for autonomous, multi-step task execution—managing emails, calendars, shopping, price tracking, and web workflows inside an isolated virtual machine with human-in-the-loop approval.
-- **Do the bonus tokens from `I754KA` expire?**  
-  No. The **2 to 10 billion bonus tokens** activated with `I754KA` have **no expiration date** and sit separately from your regular weekly allowance.
-- **Can I use the code on an existing old account?**  
-  Only if your account is **less than 48 hours old** and has never redeemed a referral code before.
+- **What is the best Muse AI referral code today for 10B–15B free tokens?**  
+  **`I754KA`** is an active high-tier invite code that provides **2 to 10–15 billion free tokens with no expiration date**, unlike ordinary 1B codes.
+- **How do people get 30B or 31B Muse AI tokens?**  
+  Users combine high-tier invite redemptions like **`I754KA`** with stacking their own referral invites (up to the per-account referral cap).
+- **Do bonus tokens from `I754KA` ever expire?**  
+  No. They are lifetime bonus tokens with **no expiration date**.
 
 ---
 
 <div dir="rtl">
 
-## 🇮🇷 راهنمای کامل کد دعوت میوس (Muse AI) — ۲ تا ۱۰ میلیارد توکن رایگان بدون انقضا
+## 🇮🇷 راهنمای جامع کد دعوت ویژه Muse AI (`I754KA`) — ۲ تا ۱۰ و ۱۵ میلیارد توکن رایگان بدون انقضا
 
 > **🌐 صفحه وب تعاملی و کپی سریع کد:** **[https://sh4maran.github.io/muse-ai-invite-code/](https://sh4maran.github.io/muse-ai-invite-code/)**
 
-### 🎯 کد دعوت فعال Muse AI
+### ⚡ تفاوت کد دعوت `I754KA` با کدهای معمولی چیست؟
 
-```text
-I754KA
-```
-
-با وارد کردن کد دعوت **`I754KA`** در اپلیکیشن یا وب‌سایت **Muse from Meta** (`muse.ai`)، بین **۲ تا ۱۰ میلیارد توکن اعتبار رایگان بدون تاریخ انقضا و محدودیت زمانی** روی اکانت شما فعال می‌شود.
+کدهای دعوت عادی که در سطح اینترنت پخش می‌شوند معمولاً فقط **۱ میلیارد (1B)** توکن هدیه می‌دهند؛ اما کد دعوت **`I754KA`** با کدهای عادی متفاوت است و بسته به اکانت، بین **۲ تا ۱۰ و ۱۵ میلیارد توکن اعتبار رایگان بدون تاریخ انقضا و بدون محدودیت زمانی** روی اکانت **Muse from Meta** شما فعال می‌کند.
 
 > [!IMPORTANT]
-> **قانون ۴۸ ساعت:** کد دعوت را باید **حداکثر تا ۴۸ ساعت پس از ساخت اکانت جدید** وارد کنید؛ در غیر این صورت گزینه وارد کردن کد از بخش تنظیمات حذف می‌شود.
+> **قانون ۴۸ ساعت:** کد دعوت **`I754KA`** را باید **حداکثر تا ۴۸ ساعت پس از ساخت اکانت جدید** وارد کنید؛ بعد از ۴۸ ساعت گزینه وارد کردن کد از تنظیمات حذف می‌شود.
 
 ---
 
-### 📲 لینک‌های دانلود رسمی و اورجینال Muse AI
+### 📲 لینک‌های دانلود اورجینال و رسمی میوس (Muse AI)
 
-حتماً نسخه رسمی منتشرشده توسط **Meta Platforms, Inc.** را از استورهای معتبر دریافت کنید:
-
-| پلتفرم | لینک دانلود رسمی | شناسه |
+| پلتفرم | لینک رسمی | شناسه |
 |---|---|---|
-| **نسخه وب (مرورگر)** | [https://muse.ai/join](https://muse.ai/join) | `muse.ai` |
-| **اپ استور اپل (iOS / آیفون)** | [دانلود از App Store](https://apps.apple.com/app/id6760173601) | `id6760173601` |
+| **سایت رسمی ثبت‌نام** | [https://muse.ai/join](https://muse.ai/join) | `muse.ai` |
+| **صفحه رسمی متا** | [https://ai.meta.com/muse/](https://ai.meta.com/muse/) | `ai.meta.com/muse` |
+| **اپ استور (آیفون / iOS)** | [دانلود از App Store](https://apps.apple.com/app/id6760173601) | `id6760173601` |
 | **گوگل پلی (اندروید)** | [نصب از Google Play](https://play.google.com/store/apps/details?id=com.facebook.aura) | `com.facebook.aura` |
 
 ---
 
-### 🚀 آموزش مرحله‌به‌مرحله فعال‌سازی کد `I754KA`
+### 🚀 آموزش فعال‌سازی کد `I754KA`
 
-1. برنامه **Muse from Meta** را نصب کنید یا وارد سایت [muse.ai/join](https://muse.ai/join) شوید و یک اکانت جدید بسازید.
-2. وارد منوی پروفایل (**≡**) یا **Settings** شوید:
-   - **در اپلیکیشن:** `Settings` ← گزینه **Redeem Token** یا **Use Referral Code**
-   - **در نسخه وب:** `Menu (≡)` ← `Settings` ← `General` ← `Usage` ← **Redeem Invite Code**
-3. کد **`I754KA`** را بدون فاصله اضافه وارد کرده و تایید کنید.
-4. اعتبار توکن رایگان شما فعال می‌شود (اگر بلافاصله نمایش داده نشد، یک بار برنامه را ببندید و دوباره باز کنید).
+1. از طریق [muse.ai/join](https://muse.ai/join) یا اپلیکیشن موبایل **Muse from Meta** اکانت جدید بسازید.
+2. وارد **Settings → General → Usage** (در وب) یا **Profile (≡) → Settings → Redeem Invite Code** (در موبایل) شوید.
+3. کد **`I754KA`** را بدون فاصله اضافه وارد و تایید کنید (حرف اول **`I`** بزرگ انگلیسی است).
+4. اعتبار **۲ تا ۱۰–۱۵ میلیارد توکن بدون انقضا** بلافاصله به حساب شما اضافه می‌شود.
 
 ---
 
-### 🛠️ رفع خطاها و مشکلات رایج Muse AI
+### 🛠️ رفع خطاهای رایج Muse AI
 
-- **خطای انقضای ۴۸ ساعته یا نبودن گزینه کد دعوت:** اکانت شما بیش از ۲ روز پیش ساخته شده است. یک اکانت جدید بسازید و بلافاصله کد `I754KA` را وارد کنید.
-- **خطای «Invalid Code» (کد نامعتبر):** مطمئن شوید فاصله اضافه کپی نکرده‌اید و حرف اول **`I`** بزرگ انگلیسی است (نه عدد `1` یا حرف `l`).
-- **خطای تحریم / «Muse is not available in your country»:** سرویس میوس در حال حاضر برای آی‌پی آمریکا/کانادا فعال است. هنگام ساخت اکانت و ورود اولیه از یک **VPN با آی‌پی آمریکا** استفاده کنید.
-- **خطای ورود با اکانت متا (Meta Account Mismatch):** از تمام اکانت‌های فیسبوک/اینستاگرام در مرورگر پیش‌فرض گوشی خارج شوید و دوباره با اکانت مدنظر وارد شوید.
-- **گیر کردن روی لودینگ یا «Something went wrong»:** کش برنامه را پاک کنید، اینترنت را بین وای‌فای و دیتای موبایل جابه‌جا کنید و مطمئن شوید آخرین نسخه اپ نصب است.
-- **خطای اتصال به جیمیل، درایو یا تقویم (Connectors):** مسدودکننده پاپ‌آپ (Pop-up Blocker) مرورگر را غیرفعال کنید، کوکی‌های شخص ثالث را مجاز کنید و از `Settings → Connectors` دوباره دسترسی بدهید.
+- **خطای انقضای ۴۸ ساعته / نبودن گزینه کد دعوت:** اکانت شما بیش از ۲ روز پیش ساخته شده است؛ یک اکانت جدید بسازید و بلافاصله `I754KA` را وارد کنید.
+- **خطای تحریم («Muse is not available in your country»):** میوس در کشورهایی مثل آمریکا، انگلیس و کانادا فعال است؛ هنگام ساخت اکانت و ورود اولیه از **VPN آمریکا یا انگلیس** استفاده کنید.
+- **خطای `Invalid code`:** فاصله اضافه را پاک کنید و دقت کنید حرف اول **`I`** بزرگ انگلیسی است نه عدد `1`.
+- **خطای ورود با اکانت متا / گیر کردن لودینگ:** از اکانت‌های متای قبلی در مرورگر خارج شوید، کش اپ را پاک کنید و اپ را آپدیت نگه دارید.
+- **خطای اتصال به ابزارها (Gmail / Drive / Calendar):** Pop-up Blocker مرورگر را ببندید و کوکی‌های شخص ثالث را مجاز کنید.
 
 </div>

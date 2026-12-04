@@ -1,25 +1,26 @@
-# Muse AI Invite Code: I754KA
+# Muse AI Invite Code: I754KA (2B to 10B–15B Free Tokens, No Expiration)
 
-> Official guide, verified store download links, and troubleshooting for **Muse from Meta** (`muse.ai`).
+> Official guide, verified store download links, token plan comparison, and troubleshooting for **Muse from Meta** (`muse.ai` / `ai.meta.com/muse`).
 
-## Invite Code Summary
-- **Code:** `I754KA`
-- **Reward:** 2 to 10 Billion Free Tokens with **no expiration date** (lifetime bonus tokens separate from weekly allowance).
+## Why I754KA Is Different From Standard 1B Codes
+- **Standard Muse AI Referral Codes:** Grant 1 Billion (1B) tokens per redemption.
+- **High-Tier Invite Code `I754KA`:** Unlocks **2 Billion to 10–15 Billion (2B–15B) free tokens with NO expiration date** (lifetime bonus credit stored separately from weekly allowances and paid Power $20/mo or Maximum $100/mo plans).
 - **Eligibility Window:** Must be redeemed **within 48 hours** of creating a new Muse AI account.
 
 ## Official Download Links
 - **Web App:** https://muse.ai/join
+- **Meta AI Muse Page:** https://ai.meta.com/muse/
 - **Apple App Store (iOS/iPadOS):** https://apps.apple.com/app/id6760173601
 - **Google Play Store (Android):** https://play.google.com/store/apps/details?id=com.facebook.aura
 
-## Redemption Steps
-1. Sign up on https://muse.ai/join or in the **Muse from Meta** mobile app.
-2. Open **Settings** (Mobile: Profile Menu -> Settings -> Redeem Token / Use Referral Code; Web: Menu -> Settings -> General -> Usage -> Redeem Invite Code).
-3. Enter `I754KA` (starts with uppercase letter `I`) without trailing spaces and confirm.
+## How to Redeem I754KA
+1. Sign up on https://muse.ai/join or in the **Muse from Meta** mobile app (available on Web, iOS, Android, and WhatsApp).
+2. Open **Settings -> General -> Usage -> Redeem invite code** (Web) or **Profile Menu -> Settings -> Redeem Token / Use Referral Code** (Mobile).
+3. Enter `I754KA` (starts with uppercase letter `I`, no trailing spaces) and confirm.
 
 ## Troubleshooting
-- **48-hour window expired:** Create a fresh account and apply `I754KA` within 48 hours.
-- **Region restriction ("not available in your country"):** Use a US-based VPN during initial account setup and sign-in.
+- **48-hour window expired / field missing:** Create a fresh account and apply `I754KA` within 48 hours of registration.
+- **Region restriction ("not available in your country"):** Use a clean US or UK VPN during initial account setup and sign-in.
 - **Invalid code:** Check for trailing spaces or `I` vs `1` typos.
 - **Meta account mismatch:** Log out of conflicting Meta/Facebook/Instagram sessions in your default browser and retry.
 - **Connector errors (Gmail/Drive/Calendar):** Allow pop-ups and third-party cookies, then re-authorize in Settings -> Connectors.
