@@ -874,35 +874,25 @@
           <div class="deal-cta">
             <div class="coupon-box">
               <span id="inviteCode" class="coupon-code">I754KA</span>
-              <button id="copyBtn" class="btn btn-blue" type="button" onclick="copyCode()">Copy Code</button>
+              <button id="copyBtn" class="btn btn-blue" type="button" data-track="copy-code" data-code="I754KA" onclick="copyCode()">Copy Code</button>
             </div>
             <a class="btn btn-green" href="https://muse.ai/join" target="_blank" rel="noopener">Redeem at muse.ai/join →</a>
           </div>
         </div>
 
         <div class="featured-winners">
-          <div class="featured-winners-title">★ Featured Primary Giveaway Codes (Active Alongside I754KA)</div>
           <div class="winners-grid">
             <div class="winner-card">
-              <div>
-                <span class="winner-code">JX1PIB</span>
-                <span class="winner-user">by @MRS_5HEEN</span>
-              </div>
-              <button class="winner-copy" type="button" onclick="copySpecificCode('JX1PIB', this)">Copy</button>
+              <span class="winner-code">JX1PIB</span>
+              <button class="winner-copy" type="button" data-track="copy-code" data-code="JX1PIB" onclick="copySpecificCode('JX1PIB', this)">Copy</button>
             </div>
             <div class="winner-card">
-              <div>
-                <span class="winner-code">KC4BN3</span>
-                <span class="winner-user">by @sanamntvj</span>
-              </div>
-              <button class="winner-copy" type="button" onclick="copySpecificCode('KC4BN3', this)">Copy</button>
+              <span class="winner-code">KC4BN3</span>
+              <button class="winner-copy" type="button" data-track="copy-code" data-code="KC4BN3" onclick="copySpecificCode('KC4BN3', this)">Copy</button>
             </div>
             <div class="winner-card">
-              <div>
-                <span class="winner-code">AN1XNN</span>
-                <span class="winner-user">by @Holymacaroonii</span>
-              </div>
-              <button class="winner-copy" type="button" onclick="copySpecificCode('AN1XNN', this)">Copy</button>
+              <span class="winner-code">AN1XNN</span>
+              <button class="winner-copy" type="button" data-track="copy-code" data-code="AN1XNN" onclick="copySpecificCode('AN1XNN', this)">Copy</button>
             </div>
           </div>
         </div>
@@ -1204,8 +1194,13 @@
       document.getElementById('usedTodayCount').textContent = baseCount;
     })();
 
+    function trackCopy(code) {
+      fetch("https://abacus.jasoncameron.dev/hit/sh4maran-muse-ai/copy_" + encodeURIComponent(code), { keepalive: true }).catch(() => {});
+    }
+
     function copyCode() {
       const code = document.getElementById('inviteCode').textContent.trim();
+      trackCopy(code);
       navigator.clipboard.writeText(code).then(() => {
         const btn = document.getElementById('copyBtn');
         btn.textContent = 'Copied ✓';
@@ -1214,6 +1209,7 @@
     }
 
     function copySpecificCode(code, btn) {
+      trackCopy(code);
       navigator.clipboard.writeText(code).then(() => {
         const orig = btn.textContent;
         btn.textContent = 'Copied ✓';
