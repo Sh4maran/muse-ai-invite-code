@@ -1195,8 +1195,15 @@
     })();
 
     function trackCopy(code) {
-      fetch("https://abacus.jasoncameron.dev/hit/sh4maran-muse-ai/copy_" + encodeURIComponent(code), { keepalive: true }).catch(() => {});
+      fetch("https://abacus.jasoncameron.dev/hit/sh4maran-muse-v2/copy_" + encodeURIComponent(code), { keepalive: true }).catch(() => {});
     }
+
+    document.addEventListener('copy', () => {
+      const sel = (window.getSelection() || '').toString().trim().toUpperCase();
+      if (['I754KA', 'JX1PIB', 'KC4BN3', 'AN1XNN'].includes(sel)) {
+        trackCopy(sel);
+      }
+    });
 
     function copyCode() {
       const code = document.getElementById('inviteCode').textContent.trim();
