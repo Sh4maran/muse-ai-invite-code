@@ -94,6 +94,32 @@ Download **Muse from Meta** (published by **Meta Platforms, Inc.**) only from of
 
 ---
 
+## 🌍 Country-Specific Guides & EU Launch (December 7, 2026)
+
+On **December 7, 2026**, Meta officially launched **Muse (Muse Spark)** across the entire **European Union** for users aged 18+. See our dedicated [European Union & Multilingual Guide (`README.eu.md`)](README.eu.md) or jump straight to your country's page:
+
+| Country / Region | Local Term / Keywords | Direct Landing Page |
+|---|---|---|
+| 🇺🇸 **United States** | Muse AI Invite Code USA | [countries/usa.html](https://sh4maran.github.io/muse-ai-invite-code/countries/usa.html) |
+| 🇬🇧 **United Kingdom** | Muse AI Invite Code UK | [countries/uk.html](https://sh4maran.github.io/muse-ai-invite-code/countries/uk.html) |
+| 🇨🇦 **Canada** | Muse AI Invite Code Canada | [countries/canada.html](https://sh4maran.github.io/muse-ai-invite-code/countries/canada.html) |
+| 🇳🇱 **Netherlands** | Muse AI Uitnodigingscode Nederland | [countries/netherlands.html](https://sh4maran.github.io/muse-ai-invite-code/countries/netherlands.html) |
+| 🇩🇪 **Germany** | Muse AI Einladungscode Deutschland | [countries/germany.html](https://sh4maran.github.io/muse-ai-invite-code/countries/germany.html) |
+| 🇫🇷 **France** | Code d'invitation Muse AI France | [countries/france.html](https://sh4maran.github.io/muse-ai-invite-code/countries/france.html) |
+| 🇪🇸 **Spain** | Código de invitación Muse AI España | [countries/spain.html](https://sh4maran.github.io/muse-ai-invite-code/countries/spain.html) |
+| 🇮🇹 **Italy** | Codice invito Muse AI Italia | [countries/italy.html](https://sh4maran.github.io/muse-ai-invite-code/countries/italy.html) |
+| 🇵🇱 **Poland** | Kod zaproszenia Muse AI Polska | [countries/poland.html](https://sh4maran.github.io/muse-ai-invite-code/countries/poland.html) |
+| 🇸🇪 **Sweden** | Muse AI Inbjudningskod Sverige | [countries/sweden.html](https://sh4maran.github.io/muse-ai-invite-code/countries/sweden.html) |
+| 🇧🇪 **Belgium** | Muse AI Uitnodigingscode / Code BE | [countries/belgium.html](https://sh4maran.github.io/muse-ai-invite-code/countries/belgium.html) |
+| 🇦🇹 **Austria** | Muse AI Einladungscode Österreich | [countries/austria.html](https://sh4maran.github.io/muse-ai-invite-code/countries/austria.html) |
+| 🇮🇪 **Ireland** | Muse AI Invite Code Ireland | [countries/ireland.html](https://sh4maran.github.io/muse-ai-invite-code/countries/ireland.html) |
+| 🇦🇺 **Australia** | Muse AI Invite Code Australia | [countries/australia.html](https://sh4maran.github.io/muse-ai-invite-code/countries/australia.html) |
+| 🌍 **Worldwide** | Global & VPN Access Guide | [countries/international.html](https://sh4maran.github.io/muse-ai-invite-code/countries/international.html) |
+
+> *Note: Standard community codes give 1B tokens. `I754KA` unlocks between 2B and 10–15B non-expiring tokens depending on Muse AI's dynamic allocation at redemption (upper cap is not guaranteed).*
+
+---
+
 <div dir="rtl">
 
 ## 🇮🇷 راهنمای جامع کد دعوت ویژه Muse AI (`I754KA`) — ۲ تا ۱۰ و ۱۵ میلیارد توکن رایگان بدون انقضا

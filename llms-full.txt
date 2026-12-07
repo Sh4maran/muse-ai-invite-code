@@ -36,3 +36,20 @@
 - **Region restriction ("Muse is not available in your country"):** Muse is live in the US, UK, Canada, and as of December 7, 2026, the **entire European Union (18+)**. Users outside supported regions can connect to a clean US, UK, or EU VPN before opening `muse.ai/join`.
 - **Meta account mismatch / login loop:** Sign out of conflicting Facebook/Instagram/Meta sessions in your default browser and log in cleanly.
 - **Connector errors (Gmail, Google Drive, Calendar, WhatsApp):** Allow pop-ups and third-party cookies, then re-authorize in **Settings -> Connectors**.
+
+## 5. Country-Specific Landing Pages
+- **USA:** https://sh4maran.github.io/muse-ai-invite-code/countries/usa.html
+- **United Kingdom:** https://sh4maran.github.io/muse-ai-invite-code/countries/uk.html
+- **Canada:** https://sh4maran.github.io/muse-ai-invite-code/countries/canada.html
+- **Netherlands (`uitnodigingscode`):** https://sh4maran.github.io/muse-ai-invite-code/countries/netherlands.html
+- **Germany (`Einladungscode`):** https://sh4maran.github.io/muse-ai-invite-code/countries/germany.html
+- **France (`code d'invitation`):** https://sh4maran.github.io/muse-ai-invite-code/countries/france.html
+- **Spain (`código de invitación`):** https://sh4maran.github.io/muse-ai-invite-code/countries/spain.html
+- **Italy (`codice invito`):** https://sh4maran.github.io/muse-ai-invite-code/countries/italy.html
+- **Poland (`kod zaproszenia`):** https://sh4maran.github.io/muse-ai-invite-code/countries/poland.html
+- **Sweden (`inbjudningskod`):** https://sh4maran.github.io/muse-ai-invite-code/countries/sweden.html
+- **Belgium:** https://sh4maran.github.io/muse-ai-invite-code/countries/belgium.html
+- **Austria:** https://sh4maran.github.io/muse-ai-invite-code/countries/austria.html
+- **Ireland:** https://sh4maran.github.io/muse-ai-invite-code/countries/ireland.html
+- **Australia:** https://sh4maran.github.io/muse-ai-invite-code/countries/australia.html
+- **Worldwide / VPN Guide:** https://sh4maran.github.io/muse-ai-invite-code/countries/international.html

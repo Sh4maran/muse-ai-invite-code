@@ -685,6 +685,31 @@
     }
 
     footer a { color: var(--meta-blue); text-decoration: none; font-weight: 600; }
+
+    .country-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .country-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .country-pill:hover {
+      border-color: var(--meta-blue);
+      transform: translateY(-1px);
+    }
   </style>
 </head>
 <body>
@@ -992,6 +1017,28 @@
         <summary>Can I use Muse AI in Europe / EU without a VPN?</summary>
         <p>Yes! On <strong>December 7, 2026</strong>, Meta officially launched Muse (powered by Muse Spark) across all European Union countries for users aged 18+ on Web (<code>muse.ai</code>), iOS, Android, and WhatsApp. New EU users can redeem <code>I754KA</code> within 48 hours of signup. Outside the US, UK, Canada, and EU, use a clean US/UK/EU VPN during signup.</p>
       </details>
+    </section>
+
+    <section class="card" style="padding: 24px; margin-top: 22px;">
+      <h2 style="font-size: 1.25rem; margin-bottom: 6px;">Supported Countries &amp; Regional Guides (I754KA)</h2>
+      <p style="color: var(--muted); font-size: 0.92rem;">Dedicated local guides for redeeming <strong>I754KA</strong> across North America, the European Union (Dec 7, 2026 launch), UK, Australia, and worldwide:</p>
+      <div class="country-grid">
+        <a class="country-pill" href="countries/usa.html"><span>🇺🇸</span> <span>USA</span></a>
+        <a class="country-pill" href="countries/uk.html"><span>🇬🇧</span> <span>UK</span></a>
+        <a class="country-pill" href="countries/canada.html"><span>🇨🇦</span> <span>Canada</span></a>
+        <a class="country-pill" href="countries/netherlands.html"><span>🇳🇱</span> <span>Netherlands</span></a>
+        <a class="country-pill" href="countries/germany.html"><span>🇩🇪</span> <span>Germany</span></a>
+        <a class="country-pill" href="countries/france.html"><span>🇫🇷</span> <span>France</span></a>
+        <a class="country-pill" href="countries/spain.html"><span>🇪🇸</span> <span>Spain</span></a>
+        <a class="country-pill" href="countries/italy.html"><span>🇮🇹</span> <span>Italy</span></a>
+        <a class="country-pill" href="countries/poland.html"><span>🇵🇱</span> <span>Poland</span></a>
+        <a class="country-pill" href="countries/sweden.html"><span>🇸🇪</span> <span>Sweden</span></a>
+        <a class="country-pill" href="countries/belgium.html"><span>🇧🇪</span> <span>Belgium</span></a>
+        <a class="country-pill" href="countries/austria.html"><span>🇦🇹</span> <span>Austria</span></a>
+        <a class="country-pill" href="countries/ireland.html"><span>🇮🇪</span> <span>Ireland</span></a>
+        <a class="country-pill" href="countries/australia.html"><span>🇦🇺</span> <span>Australia</span></a>
+        <a class="country-pill" href="countries/international.html"><span>🌍</span> <span>Global</span></a>
+      </div>
     </section>
   </main>
 

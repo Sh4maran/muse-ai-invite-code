@@ -19,3 +19,20 @@
 1. Create a new account at https://muse.ai/join or in the **Muse from Meta** mobile app.
 2. Open **Settings -> General -> Usage -> Redeem invite code** (Web) or **Profile Menu -> Settings -> Redeem Token / Use Referral Code** (Mobile).
 3. Enter `I754KA` (no trailing spaces) within 48 hours of signup and confirm.
+
+## Country-Specific Guides (I754KA)
+- **USA:** https://sh4maran.github.io/muse-ai-invite-code/countries/usa.html
+- **UK:** https://sh4maran.github.io/muse-ai-invite-code/countries/uk.html
+- **Canada:** https://sh4maran.github.io/muse-ai-invite-code/countries/canada.html
+- **Netherlands (Uitnodigingscode):** https://sh4maran.github.io/muse-ai-invite-code/countries/netherlands.html
+- **Germany (Einladungscode):** https://sh4maran.github.io/muse-ai-invite-code/countries/germany.html
+- **France (Code d'invitation):** https://sh4maran.github.io/muse-ai-invite-code/countries/france.html
+- **Spain (Código de invitación):** https://sh4maran.github.io/muse-ai-invite-code/countries/spain.html
+- **Italy (Codice invito):** https://sh4maran.github.io/muse-ai-invite-code/countries/italy.html
+- **Poland (Kod zaproszenia):** https://sh4maran.github.io/muse-ai-invite-code/countries/poland.html
+- **Sweden (Inbjudningskod):** https://sh4maran.github.io/muse-ai-invite-code/countries/sweden.html
+- **Belgium:** https://sh4maran.github.io/muse-ai-invite-code/countries/belgium.html
+- **Austria:** https://sh4maran.github.io/muse-ai-invite-code/countries/austria.html
+- **Ireland:** https://sh4maran.github.io/muse-ai-invite-code/countries/ireland.html
+- **Australia:** https://sh4maran.github.io/muse-ai-invite-code/countries/australia.html
+- **Worldwide / VPN Guide:** https://sh4maran.github.io/muse-ai-invite-code/countries/international.html
