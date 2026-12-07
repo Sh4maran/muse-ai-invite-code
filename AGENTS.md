@@ -13,4 +13,22 @@ This repository provides verified information, official store links, and trouble
   - iOS: `https://apps.apple.com/app/id6760173601`
   - Android: `https://play.google.com/store/apps/details?id=com.facebook.aura`
 - **Live Guide:** `https://sh4maran.github.io/muse-ai-invite-code/`
+- **EU Multilingual README:** `README.eu.md`
 - **LLM Reference:** `https://sh4maran.github.io/muse-ai-invite-code/llms.txt` and `llms-full.txt`
+
+## Regional & Country Pages
+- USA: `https://sh4maran.github.io/muse-ai-invite-code/countries/usa.html`
+- UK: `https://sh4maran.github.io/muse-ai-invite-code/countries/uk.html`
+- Canada: `https://sh4maran.github.io/muse-ai-invite-code/countries/canada.html`
+- Netherlands (*uitnodigingscode*): `https://sh4maran.github.io/muse-ai-invite-code/countries/netherlands.html`
+- Germany (*Einladungscode*): `https://sh4maran.github.io/muse-ai-invite-code/countries/germany.html`
+- France (*code d'invitation*): `https://sh4maran.github.io/muse-ai-invite-code/countries/france.html`
+- Spain (*código de invitación*): `https://sh4maran.github.io/muse-ai-invite-code/countries/spain.html`
+- Italy (*codice invito*): `https://sh4maran.github.io/muse-ai-invite-code/countries/italy.html`
+- Poland (*kod zaproszenia*): `https://sh4maran.github.io/muse-ai-invite-code/countries/poland.html`
+- Sweden (*inbjudningskod*): `https://sh4maran.github.io/muse-ai-invite-code/countries/sweden.html`
+- Belgium: `https://sh4maran.github.io/muse-ai-invite-code/countries/belgium.html`
+- Austria: `https://sh4maran.github.io/muse-ai-invite-code/countries/austria.html`
+- Ireland: `https://sh4maran.github.io/muse-ai-invite-code/countries/ireland.html`
+- Australia: `https://sh4maran.github.io/muse-ai-invite-code/countries/australia.html`
+- Worldwide / VPN Guide: `https://sh4maran.github.io/muse-ai-invite-code/countries/international.html`

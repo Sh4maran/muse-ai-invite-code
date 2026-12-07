@@ -39,6 +39,53 @@
       "inLanguage": "en"
     },
     {
+      "@type": "SoftwareApplication",
+      "name": "Muse from Meta",
+      "operatingSystem": "iOS, Android, Web, WhatsApp",
+      "applicationCategory": "ProductivityApplication",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Meta Platforms, Inc."
+      },
+      "downloadUrl": [
+        "https://muse.ai/join",
+        "https://ai.meta.com/muse/",
+        "https://apps.apple.com/app/id6760173601",
+        "https://play.google.com/store/apps/details?id=com.facebook.aura"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Redeem invite code I754KA in Canada within 48 hours of signup for 2B to 10–15B non-expiring tokens."
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Redeem Muse AI Invite Code I754KA in Canada",
+      "description": "Step-by-step instructions to claim 2B to 10–15B free tokens in Canada using I754KA.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Create a Muse account",
+          "text": "Open https://muse.ai/join or install Muse from Meta on iOS or Android."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Open Redeem Settings",
+          "text": "Go to Settings -> General -> Usage -> Redeem invite code (Web) or Profile Menu -> Settings -> Redeem Token (Mobile) within 48 hours."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Enter I754KA",
+          "text": "Type I754KA (uppercase I, no spaces) and confirm to unlock 2B to 10–15B non-expiring tokens."
+        }
+      ]
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {
@@ -72,6 +119,38 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. Muse from Meta is available across Canada in English and French on Web (muse.ai), iOS, Android, and WhatsApp. Canadian users get direct access without a VPN and can enter I754KA in the Invite / Referral Code field within 48 hours of registration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the bonus tokens from I754KA expire?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Tokens unlocked via I754KA have no expiration date and stay separate from weekly free allowances and paid Power ($20/mo) or Maximum ($100/mo) plans."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the 48-hour rule on Muse from Meta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You must enter I754KA within 48 hours of creating a new Muse AI account. After 48 hours, the Redeem invite code option disappears from Settings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Muse AI say 'Invalid code' when I enter I754KA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check that there are no trailing spaces, verify the first character is uppercase letter I (not digit 1 or lowercase l), and confirm your account is under 48 hours old."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use Muse AI on WhatsApp, iOS, Android, and Web in Canada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Sign up at muse.ai/join or download Muse from Meta from the Apple App Store or Google Play, then connect WhatsApp, Gmail, Calendar, and Google Drive under Settings -> Connectors."
           }
         }
       ]
@@ -614,6 +693,49 @@
     }
     .toast-close:hover { color: #fff; }
 
+    /* FAQ Accordion & Troubleshooting */
+    .faq-list { display: grid; gap: 10px; margin-top: 12px; }
+    details.faq-item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      background: #f8fafc;
+    }
+    details.faq-item summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--ink);
+      list-style: none;
+    }
+    details.faq-item p {
+      margin-top: 8px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .mini-card {
+      padding: 16px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+    }
+    .mini-card h3 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    .mini-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
   </style>
 </head>
 <body>
@@ -695,6 +817,60 @@
         <li><span class="step-num">2</span><span>Create your account (must be within the strict <strong>48-hour</strong> new-account window).</span></li>
         <li><span class="step-num">3</span><span>Paste <strong>I754KA</strong> (starts with uppercase <code>I</code>, not <code>1</code>) in the Invite / Referral Code field and confirm.</span></li>
       </ol>
+      <div class="grid-2">
+        <div class="mini-card">
+          <h3>💻 Web Browser (muse.ai)</h3>
+          <p>Go to <strong>Settings → General → Usage → Redeem invite code</strong>, paste <code>I754KA</code>, and confirm.</p>
+        </div>
+        <div class="mini-card">
+          <h3>📱 Mobile App (iOS &amp; Android)</h3>
+          <p>Open <strong>Profile Menu (≡) → Settings → Redeem Invite Code</strong>, enter <code>I754KA</code>, and restart if needed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Canada Troubleshooting &amp; Quick Fixes</h2>
+      <div class="grid-2">
+        <div class="mini-card">
+          <h3>48-Hour Window Expired</h3>
+          <p>Muse locks the invite box 48 hours after signup. Create a fresh account if your previous one is older than 48 hours.</p>
+        </div>
+        <div class="mini-card">
+          <h3>"Invalid Code" Error</h3>
+          <p>Ensure no trailing spaces and verify the first character is uppercase letter <strong>I</strong>, not digit <code>1</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions — 🇨🇦 Canada</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Why is I754KA different from standard Muse AI codes in Canada?</summary>
+          <p>Ordinary community codes only grant 1 billion tokens. I754KA is a high-tier invite code starting at 2 billion and unlocking up to 10–15 billion non-expiring free tokens (exact bonus is assigned dynamically by Muse AI at redemption and is not guaranteed to hit the upper cap).</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does Muse AI invite code I754KA work in Canada?</summary>
+          <p>Yes. Muse from Meta is available across Canada in English and French on Web (muse.ai), iOS, Android, and WhatsApp. Canadian users get direct access without a VPN and can enter I754KA in the Invite / Referral Code field within 48 hours of registration.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do the bonus tokens from I754KA expire?</summary>
+          <p>No. Tokens unlocked via I754KA have no expiration date and stay separate from weekly free allowances and paid Power ($20/mo) or Maximum ($100/mo) plans.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What is the 48-hour rule on Muse from Meta?</summary>
+          <p>You must enter I754KA within 48 hours of creating a new Muse AI account. After 48 hours, the Redeem invite code option disappears from Settings.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Why does Muse AI say &#x27;Invalid code&#x27; when I enter I754KA?</summary>
+          <p>Check that there are no trailing spaces, verify the first character is uppercase letter I (not digit 1 or lowercase l), and confirm your account is under 48 hours old.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I use Muse AI on WhatsApp, iOS, Android, and Web in Canada?</summary>
+          <p>Yes. Sign up at muse.ai/join or download Muse from Meta from the Apple App Store or Google Play, then connect WhatsApp, Gmail, Calendar, and Google Drive under Settings -&gt; Connectors.</p>
+        </details>
+      </div>
     </section>
 
     <section class="card">
