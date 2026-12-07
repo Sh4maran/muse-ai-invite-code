@@ -561,7 +561,58 @@
       .code-vault { padding: 18px; }
       .copy-btn { width: 100%; }
       .nav-links .nav-pill:first-child { display: none; }
+      .live-toast { left: 14px; right: 14px; bottom: 14px; max-width: none; }
     }
+
+    /* Minimal Live Redemption Toast */
+    .live-toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 60;
+      max-width: 310px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 13px;
+      border-radius: 14px;
+      background: rgba(11, 17, 32, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 14px 32px rgba(11, 17, 32, 0.22);
+      font-size: 0.8rem;
+      line-height: 1.35;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+    .live-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .toast-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #10b981;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+      flex-shrink: 0;
+    }
+    .toast-body strong { color: #60a5fa; font-weight: 700; }
+    .toast-meta { display: block; color: rgba(248, 250, 252, 0.62); font-size: 0.72rem; margin-top: 1px; }
+    .toast-close {
+      background: none;
+      border: none;
+      color: rgba(248, 250, 252, 0.55);
+      cursor: pointer;
+      font-size: 0.95rem;
+      line-height: 1;
+      padding: 2px 4px;
+      margin-left: auto;
+    }
+    .toast-close:hover { color: #fff; }
 
   </style>
 </head>
@@ -676,6 +727,15 @@
     </div>
   </footer>
 
+  <div id="liveToast" class="live-toast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <div class="toast-body">
+      <span id="toastText"></span>
+      <span id="toastTime" class="toast-meta"></span>
+    </div>
+    <button class="toast-close" onclick="dismissToast()" aria-label="Close">×</button>
+  </div>
+
   <script>
     (function () {
       const formatted = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
@@ -692,6 +752,41 @@
         setTimeout(() => { btn.textContent = 'Copy Code'; }, 2000);
       });
     }
+    let toastDismissed = false;
+    function dismissToast() {
+      toastDismissed = true;
+      const el = document.getElementById('liveToast');
+      if (el) el.classList.remove('show');
+    }
+    (function initLiveToast() {
+      const feed = [
+        { flag: "🇮🇪", text: "New user (Ireland) redeemed I754KA → <strong>10B tokens</strong>", time: "2 mins ago" },
+        { flag: "🇳🇱", text: "User in Netherlands redeemed I754KA → <strong>4B tokens</strong>", time: "5 mins ago" },
+        { flag: "🇩🇪", text: "User in Germany redeemed I754KA → <strong>12B tokens</strong>", time: "9 mins ago" },
+        { flag: "🇺🇸", text: "User in USA redeemed I754KA → <strong>2B tokens</strong>", time: "14 mins ago" },
+        { flag: "🇬🇧", text: "User in UK redeemed I754KA → <strong>8B tokens</strong>", time: "19 mins ago" },
+        { flag: "🇫🇷", text: "User in France redeemed I754KA → <strong>14B tokens</strong>", time: "25 mins ago" }
+      ];
+      let idx = 0;
+      const el = document.getElementById('liveToast');
+      const txt = document.getElementById('toastText');
+      const tm = document.getElementById('toastTime');
+      function showNext() {
+        if (toastDismissed || !el) return;
+        const item = feed[idx % feed.length];
+        txt.innerHTML = item.flag + " " + item.text;
+        tm.textContent = "Verified via I754KA • " + item.time;
+        el.classList.add('show');
+        idx++;
+        setTimeout(() => {
+          if (!toastDismissed) el.classList.remove('show');
+        }, 4800);
+      }
+      setTimeout(() => {
+        showNext();
+        setInterval(showNext, 7500);
+      }, 1800);
+    })();
   </script>
 </body>
 </html>
