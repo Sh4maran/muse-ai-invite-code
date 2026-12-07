@@ -751,6 +751,66 @@
     @media (max-width: 640px) {
       .live-toast { left: 14px; right: 14px; bottom: 14px; max-width: none; }
     }
+
+    /* Featured Community Giveaway Main Codes */
+    .featured-winners {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--border);
+    }
+    .featured-winners-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .winners-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+    }
+    .winner-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+    }
+    .winner-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: 0.08em;
+    }
+    .winner-user {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .winner-copy {
+      appearance: none;
+      border: 1px solid rgba(0, 129, 251, 0.25);
+      background: rgba(0, 129, 251, 0.08);
+      color: var(--meta-dark);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .winner-copy:hover {
+      background: var(--meta-blue);
+      color: #fff;
+      border-color: var(--meta-blue);
+    }
   </style>
 </head>
 <body>
@@ -817,6 +877,33 @@
               <button id="copyBtn" class="btn btn-blue" type="button" onclick="copyCode()">Copy Code</button>
             </div>
             <a class="btn btn-green" href="https://muse.ai/join" target="_blank" rel="noopener">Redeem at muse.ai/join →</a>
+          </div>
+        </div>
+
+        <div class="featured-winners">
+          <div class="featured-winners-title">★ Featured Primary Giveaway Codes (Active Alongside I754KA)</div>
+          <div class="winners-grid">
+            <div class="winner-card">
+              <div>
+                <span class="winner-code">JX1PIB</span>
+                <span class="winner-user">by @MRS_5HEEN</span>
+              </div>
+              <button class="winner-copy" type="button" onclick="copySpecificCode('JX1PIB', this)">Copy</button>
+            </div>
+            <div class="winner-card">
+              <div>
+                <span class="winner-code">KC4BN3</span>
+                <span class="winner-user">by @sanamntvj</span>
+              </div>
+              <button class="winner-copy" type="button" onclick="copySpecificCode('KC4BN3', this)">Copy</button>
+            </div>
+            <div class="winner-card">
+              <div>
+                <span class="winner-code">AN1XNN</span>
+                <span class="winner-user">by @Holymacaroonii</span>
+              </div>
+              <button class="winner-copy" type="button" onclick="copySpecificCode('AN1XNN', this)">Copy</button>
+            </div>
           </div>
         </div>
 
@@ -1123,6 +1210,14 @@
         const btn = document.getElementById('copyBtn');
         btn.textContent = 'Copied ✓';
         setTimeout(() => { btn.textContent = 'Copy Code'; }, 2000);
+      });
+    }
+
+    function copySpecificCode(code, btn) {
+      navigator.clipboard.writeText(code).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied ✓';
+        setTimeout(() => { btn.textContent = orig; }, 1800);
       });
     }
 

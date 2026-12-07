@@ -736,6 +736,64 @@
       color: var(--muted);
     }
 
+    /* Featured Community Giveaway Main Codes */
+    .winners-wrap {
+      margin-bottom: 20px;
+    }
+    .winners-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .winners-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+    }
+    .winner-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 15px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+    }
+    .winner-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: 0.08em;
+    }
+    .winner-user {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .winner-copy {
+      appearance: none;
+      border: 1px solid rgba(0, 129, 251, 0.25);
+      background: rgba(0, 129, 251, 0.08);
+      color: var(--meta-dark);
+      border-radius: 9px;
+      padding: 7px 13px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .winner-copy:hover {
+      background: var(--meta-blue);
+      color: #fff;
+      border-color: var(--meta-blue);
+    }
+
   </style>
 </head>
 <body>
@@ -783,6 +841,33 @@
           <div class="code-sub">Starts at 2B → up to 10–15B lifetime tokens • Redeem within 48h of signup</div>
         </div>
         <button id="copyBtn" class="copy-btn" onclick="copyCode()">Copy Code</button>
+      </div>
+
+      <div class="winners-wrap">
+        <div class="winners-label">★ Featured Primary Giveaway Codes (Active Alongside I754KA)</div>
+        <div class="winners-grid">
+          <div class="winner-card">
+            <div>
+              <span class="winner-code">JX1PIB</span>
+              <span class="winner-user">by @MRS_5HEEN</span>
+            </div>
+            <button class="winner-copy" type="button" onclick="copySpecificCode('JX1PIB', this)">Copy</button>
+          </div>
+          <div class="winner-card">
+            <div>
+              <span class="winner-code">KC4BN3</span>
+              <span class="winner-user">by @sanamntvj</span>
+            </div>
+            <button class="winner-copy" type="button" onclick="copySpecificCode('KC4BN3', this)">Copy</button>
+          </div>
+          <div class="winner-card">
+            <div>
+              <span class="winner-code">AN1XNN</span>
+              <span class="winner-user">by @Holymacaroonii</span>
+            </div>
+            <button class="winner-copy" type="button" onclick="copySpecificCode('AN1XNN', this)">Copy</button>
+          </div>
+        </div>
       </div>
 
       <div class="compare-grid">
@@ -926,6 +1011,13 @@
         const btn = document.getElementById('copyBtn');
         btn.textContent = 'Copied ✓';
         setTimeout(() => { btn.textContent = 'Copy Code'; }, 2000);
+      });
+    }
+    function copySpecificCode(code, btn) {
+      navigator.clipboard.writeText(code).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied ✓';
+        setTimeout(() => { btn.textContent = orig; }, 1800);
       });
     }
     let toastDismissed = false;
