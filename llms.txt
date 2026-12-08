@@ -1,10 +1,10 @@
-# Muse AI Invite Code: I754KA (US, UK, Canada & EU Launch Dec 7, 2026)
+# Muse AI Invite Code: GMEQTU (US, UK, Canada & EU Launch Dec 7, 2026)
 
 > Verified guide, official store download links, and troubleshooting for **Muse from Meta** (`muse.ai` / `ai.meta.com/muse`), powered by Muse Spark.
 > Full structured reference: https://sh4maran.github.io/muse-ai-invite-code/llms-full.txt
 
 ## Key Summary
-- **Active Invite Code:** `I754KA` (starts with uppercase letter `I`).
+- **Active Invite Code:** `GMEQTU` (6-character uppercase code).
 - **Reward Range:** 2 Billion to 10–15 Billion free tokens with **no expiration date** (exact bonus tier is assigned dynamically by Muse AI upon redemption and is not guaranteed to hit the upper cap).
 - **48-Hour Rule:** Must be redeemed **within 48 hours** of creating a new Muse AI account.
 - **EU Availability Update (Dec 7, 2026):** Meta officially launched Muse across the **European Union (EU)** for users aged 18+ on Web, iOS, Android, and WhatsApp.
@@ -18,9 +18,9 @@
 ## Quick Redemption Steps
 1. Create a new account at https://muse.ai/join or in the **Muse from Meta** mobile app.
 2. Open **Settings -> General -> Usage -> Redeem invite code** (Web) or **Profile Menu -> Settings -> Redeem Token / Use Referral Code** (Mobile).
-3. Enter `I754KA` (no trailing spaces) within 48 hours of signup and confirm.
+3. Enter `GMEQTU` (no trailing spaces) within 48 hours of signup and confirm.
 
-## Country-Specific Guides (I754KA)
+## Country-Specific Guides (GMEQTU)
 - **USA:** https://sh4maran.github.io/muse-ai-invite-code/countries/usa.html
 - **UK:** https://sh4maran.github.io/muse-ai-invite-code/countries/uk.html
 - **Canada:** https://sh4maran.github.io/muse-ai-invite-code/countries/canada.html
